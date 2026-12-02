@@ -1,16 +1,72 @@
-## Hi there 👋
+# LUXA Ecosystem (`luxa-1`)
 
-<!--
-**luxaecosystem/luxaecosystem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Sovereign Cosmos SDK Layer-1 Blockchain, Interchain Liquidity & Non-Custodial Infrastructure.**
 
-Here are some ideas to get you started:
+LUXA Ecosystem is an open-source, community-driven Layer-1 blockchain architecture engineered on **Cosmos SDK v0.50.10**, **CometBFT v0.38.12**, and **CosmWasm (`wasmd v0.50.0`)**. Designed to remove traditional Web3 onboarding barriers, LUXA pairs sub-second finality and micro-gas fees with native IBC interoperability, verifiable DEX liquidity, and client-side encrypted self-custody.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Website](https://img.shields.io/badge/Website-luxaecosystem.xyz-00FFCC?style=flat-square&logo=googlechrome&logoColor=black)](https://luxaecosystem.xyz)
+[![Explorer](https://img.shields.io/badge/Explorer-Ping.pub-38bdf8?style=flat-square)](https://explorer.luxaecosystem.xyz/luxa)
+[![Sponsor](https://img.shields.io/badge/Support-LUXA_Ecosystem-f43f5e?style=flat-square&logo=githubsponsors&logoColor=white)](https://luxaecosystem.xyz/donate.html)
+[![Telegram](https://img.shields.io/badge/Telegram-@LuxaToken__Official-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/LuxaToken_Official)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/8mvXtjCsn)
+
+---
+
+### Core Ecosystem Architecture
+
+* **LUXA Layer-1 (`luxa-1`):** Sovereign Cosmos SDK mainnet (`luxa` Bech32 prefix, SLIP-0044 coin type `118`) featuring a fixed maximum supply of **1,002,500,000 LUXA** (`uluxa`) with **0% inflation**, 21-day unbonding, and enabled CosmWasm smart contracts.
+* **LDEX Hybrid Exchange (`ldex.luxaecosystem.xyz`):** CosmWasm-powered hybrid Automated Market Maker (AMM) and order-book trading terminal with verifiable on-chain reserves.
+* **Spider Vault:** Non-custodial, multi-platform wallet mesh (Web, Chrome Web Store extension, and Android APK) secured by client-side **PBKDF2 & AES-256-GCM** encryption.
+* **LUXA Lang (`luxac`) & Studio:** Domain-specific smart contract language, compiler toolchain, and browser IDE built for compiling and deploying contracts across CosmWasm and EVM targets.
+* **Multilingual Telegram Web3 Gateway:** Zero-barrier mobile onboarding across 6 languages (English, Arabic, French, Spanish, Russian, and Turkish) integrating ecosystem quests, mining, and partner campaigns.
+
+---
+
+### Native IBC Interoperability
+
+`luxa-1` maintains active ICS-20 (`ics20-1`) IBC transfer channels connecting native LUXA liquidity across the Interchain:
+
+| Counterparty Chain | Chain ID | LUXA Channel | Counterparty Channel |
+| :--- | :--- | :--- | :--- |
+| **Osmosis** | `osmosis-1` | `channel-1` | `channel-111100` |
+| **Cosmos Hub** | `cosmoshub-4` | `channel-2` | `channel-1941` |
+| **Celestia** | `celestia` | `channel-3` | `channel-709` |
+| **Noble** | `noble-1` | `channel-4` | `channel-640` |
+
+---
+
+### Public Network Endpoints & Explorers
+
+* **Official Website:** [luxaecosystem.xyz](https://luxaecosystem.xyz)
+* **CometBFT RPC:** `https://rpc.luxaecosystem.xyz`
+* **Cosmos REST API (LCD):** `https://api.luxaecosystem.xyz`
+* **Ping.pub Explorer:** [explorer.luxaecosystem.xyz/luxa](https://explorer.luxaecosystem.xyz/luxa)
+* **LUXA Native Explorer:** [luxaecosystem.xyz/explorer.html](https://luxaecosystem.xyz/explorer.html)
+
+---
+
+### Official Telegram Ecosystem & Community
+
+* **Global Mini App & Wallet Gateway:** [@LuxaEcosystemBot](https://t.me/LuxaEcosystemBot)
+* **Arabic Mini App (`بوت لوكسا العربي`):** [@LuxaArabic_bot](https://t.me/LuxaArabic_bot)
+* **LUXA Galaxy Quest Hub:** [@Luxa_Galaxy_bot](https://t.me/Luxa_Galaxy_bot)
+* **Ads & Partnerships Intake:** [@LuxaAdsBot](https://t.me/LuxaEcosystemBot) *(Managed via `@marcovector`)*
+* **Official Announcement Channel:** [t.me/LuxaToken_Official](https://t.me/LuxaToken_Official)
+* **Global Community Group:** [t.me/LuxaCommunity](https://t.me/LuxaCommunity)
+
+---
+
+### Featured Repositories
+
+* [`luxaecosystem/luxa-chain`](https://github.com/luxaecosystem/luxa-chain) — Core Cosmos SDK Layer-1 blockchain node (`luxad`), mainnet parameters, validator reference, and IBC channel registry.
+* [`luxaecosystem/.github`](https://github.com/luxaecosystem/.github) — Organization-wide community health files and sponsorship configuration.
+
+---
+
+### Support & Security
+
+* **Support Open Infrastructure:** Contribute via [luxaecosystem.xyz/donate.html](https://luxaecosystem.xyz/donate.html) (`LUXA`, `Noble USDC`, `ATOM`, `USDT`, `SOL`) or via the **Sponsor** button on our repositories.
+* **General & Partnership Inquiries:** `contact@luxaecosystem.xyz`
+* **Security & Vulnerability Disclosures:** Please report security issues privately to `info@luxaecosystem.xyz` rather than opening public GitHub issues.
+
+> **Security Notice:** Always verify official endpoints, smart contract addresses, and channels on [luxaecosystem.xyz/official-verification.html](https://luxaecosystem.xyz/official-verification.html). The LUXA team will never ask for your seed phrase or private keys.
