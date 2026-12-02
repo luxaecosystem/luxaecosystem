@@ -86,6 +86,8 @@ These are the **only official LUXA Ecosystem pages**. Any other page, group or a
 
 ---
 
+* [`luxaecosystem/luxa-explorer`](https://github.com/luxaecosystem/luxa-explorer): Open-source block explorer for luxa-1, built with React and Vite.
+
 ### Support & Security
 
 * **Support Open Infrastructure:** Contribute via [luxaecosystem.xyz/donate.html](https://luxaecosystem.xyz/donate.html) (`LUXA`, `Noble USDC`, `ATOM`, `USDT`, `SOL`) or via the **Sponsor** button on our repositories.
