@@ -38,8 +38,8 @@ LUXA Ecosystem is an open-source, community-driven Layer-1 blockchain architectu
 ### Public Network Endpoints & Explorers
 
 * **Official Website:** [luxaecosystem.xyz](https://luxaecosystem.xyz)
-* **CometBFT RPC:** `https://rpc.luxaecosystem.xyz`
-* **Cosmos REST API (LCD):** `https://api.luxaecosystem.xyz`
+* **CometBFT RPC:** https://rpc.luxaecosystem.xyz
+* **Cosmos REST API (LCD):** https://api.luxaecosystem.xyz
 * **Ping.pub Explorer:** [explorer.luxaecosystem.xyz/luxa](https://explorer.luxaecosystem.xyz/luxa)
 * **LUXA Native Explorer:** [luxaecosystem.xyz/explorer.html](https://luxaecosystem.xyz/explorer.html)
 
