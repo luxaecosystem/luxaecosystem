@@ -72,3 +72,20 @@ LUXA Ecosystem is an open-source, community-driven Layer-1 blockchain architectu
 * **Security & Vulnerability Disclosures:** Please report security issues privately to `info@luxaecosystem.xyz` rather than opening public GitHub issues.
 
 > **Security Notice:** Always verify official endpoints, smart contract addresses, and channels on [luxaecosystem.xyz/official-verification.html](https://luxaecosystem.xyz/official-verification.html). The LUXA team will never ask for your seed phrase or private keys.
+>
+> ## 🌐 Official Channels
+
+These are the **only official LUXA Ecosystem pages**. Any other page, group or account using the LUXA name is **not** affiliated with us.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-luxaecosystem-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/luxaecosystem)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@LuxaEcosystem)
+[![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](LINK_FACEBOOK)
+[![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/luxaecosystem)
+[![Telegram](https://img.shields.io/badge/Telegram-Community-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LuxaCommunity)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/d9sXkQ7g8a)
+
+</div>
+
+> ⚠️ Always verify links at [luxaecosystem.xyz/official-verification.html](https://luxaecosystem.xyz/official-verification.html). The LUXA team will never ask for your seed phrase or private keys, and will never DM you first with offers.
