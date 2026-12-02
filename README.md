@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/luxaecosystem/luxa-logo/main/logos/LUXA_ECOSYSTEM.png" alt="LUXA Ecosystem" width="100%">
+</div>
+
 # LUXA Ecosystem (`luxa-1`)
 
 **Sovereign Cosmos SDK Layer-1 Blockchain, Interchain Liquidity & Non-Custodial Infrastructure.**
