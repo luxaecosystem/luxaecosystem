@@ -2,8 +2,6 @@
   <img src="https://raw.githubusercontent.com/luxaecosystem/luxa-logo/main/logos/LUXA_ECOSYSTEM.png" alt="LUXA Ecosystem" width="100%">
 </div>
 
-# LUXA Ecosystem (`luxa-1`)
-
 **Sovereign Cosmos SDK Layer-1 Blockchain, Interchain Liquidity & Non-Custodial Infrastructure.**
 
 LUXA Ecosystem is an open-source, community-driven Layer-1 blockchain architecture engineered on **Cosmos SDK v0.50.10**, **CometBFT v0.38.12**, and **CosmWasm (`wasmd v0.50.0`)**. Designed to remove traditional Web3 onboarding barriers, LUXA pairs sub-second finality and micro-gas fees with native IBC interoperability, verifiable DEX liquidity, and client-side encrypted self-custody.
