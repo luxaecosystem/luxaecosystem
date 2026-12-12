@@ -60,6 +60,7 @@ These are the **only official LUXA Ecosystem pages**. Any other page, group or a
 | **Neutron** | `neutron-1` | `channel-7` | `channel-7526` |
 | **Kava** | `kava_2222-10` | `channel-8` | `channel-164` |
 | **GenesisL1** | `genesis_29-2` | `channel-9` | `channel-2` |
+| Secret Network | `secret-4` | `channel-10` | `channel-256` | 
 
 ---
 
