@@ -4,7 +4,7 @@
 
 <div align="center">
 
-**Sovereign Cosmos SDK Layer-1 Blockchain, Interchain Liquidity & Non-Custodial Infrastructure.**
+**Sovereign Architecture. Shared Wealth & True Ownership.**
 
 [![Website](https://img.shields.io/badge/Website-luxaecosystem.xyz-00FFCC?style=flat-square&logo=googlechrome&logoColor=black)](https://luxaecosystem.xyz)
 [![Scan Explorer](https://img.shields.io/badge/Scan_Explorer-scan.luxaecosystem.xyz-facc15?style=flat-square)](https://scan.luxaecosystem.xyz)
@@ -13,7 +13,7 @@
 
 </div>
 
-LUXA Ecosystem is an open-source, community-driven Layer-1 blockchain architecture engineered on **Cosmos SDK v0.50.10**, **CometBFT v0.38.12**, and **CosmWasm (`wasmd v0.50.0`)**. Designed to remove traditional Web3 onboarding barriers, LUXA pairs fast finality and low-cost transactions with native IBC interoperability, verifiable DEX liquidity, and client-side encrypted self-custody.
+An autonomous Layer-1 consensus protocol engineered for absolute economic redistribution. Powered by **Cosmos SDK v0.50.10**, **CometBFT v0.38.12**, **CosmWasm (`wasmd v0.50.0`)**, the client-side **Spider Vault** mesh, deterministic mathematical halving, and universal zero-barrier participation.
 
 ---
 
@@ -37,7 +37,7 @@ These are the **only official LUXA Ecosystem pages**. Any other page, group or a
 
 ### Core Ecosystem Architecture
 
-- **LUXA Layer-1 (`luxa-1`):** Sovereign Cosmos SDK mainnet (`luxa` Bech32 prefix, SLIP-0044 coin type `118`) featuring a fixed maximum supply of **1,002,500,000 LUXA** (`uluxa`) with **0% inflation**, 21-day unbonding, and enabled CosmWasm smart contracts.
+- **LUXA Layer-1 (`luxa-1`):** Sovereign Cosmos SDK mainnet (`luxa` Bech32 prefix, SLIP-0044 coin type `118`) featuring a fixed maximum supply of **1,002,500,000 LUXA** (`uluxa`) with **0% inflation**, deterministic mathematical halving, 21-day unbonding, and enabled CosmWasm smart contracts (`v0.50.0`).
 - **LDEX Hybrid Exchange ([ldex.luxaecosystem.xyz](https://ldex.luxaecosystem.xyz)):** CosmWasm-powered hybrid Automated Market Maker (AMM) and order-book trading terminal with verifiable on-chain reserves.
 - **Spider Vault:** Non-custodial, multi-platform wallet mesh (Web, Chrome Web Store extension, and Android APK) secured by client-side **PBKDF2 & AES-256-GCM** encryption.
 - **LUXA Lang (`luxac`) & Studio:** Domain-specific smart contract language, compiler toolchain, and browser IDE built for compiling and deploying contracts across CosmWasm and EVM targets.
@@ -47,7 +47,7 @@ These are the **only official LUXA Ecosystem pages**. Any other page, group or a
 
 ### Native IBC Interoperability
 
-`luxa-1` maintains 9 active ICS-20 (`ics20-1`) mainnet IBC transfer channels connecting native LUXA liquidity across the Interchain:
+`luxa-1` maintains **10 active ICS-20 (`ics20-1`)** mainnet IBC transfer channels connecting native LUXA liquidity across the Interchain:
 
 | Counterparty Chain | Chain ID | LUXA Channel | Counterparty Channel |
 | :--- | :--- | :--- | :--- |
@@ -60,7 +60,7 @@ These are the **only official LUXA Ecosystem pages**. Any other page, group or a
 | **Neutron** | `neutron-1` | `channel-7` | `channel-7526` |
 | **Kava** | `kava_2222-10` | `channel-8` | `channel-164` |
 | **GenesisL1** | `genesis_29-2` | `channel-9` | `channel-2` |
-| Secret Network | `secret-4` | `channel-10` | `channel-256` | 
+| **Secret Network** | `secret-4` | `channel-10` | `channel-256` |
 
 ---
 
@@ -68,35 +68,28 @@ These are the **only official LUXA Ecosystem pages**. Any other page, group or a
 
 - **Official Website:** [luxaecosystem.xyz](https://luxaecosystem.xyz)
 - **Scan Explorer (Multi-Chain & DeFi Hub):** [scan.luxaecosystem.xyz](https://scan.luxaecosystem.xyz)
-- **CometBFT RPC:** https://rpc.luxaecosystem.xyz
-- **Cosmos REST API (LCD):** https://api.luxaecosystem.xyz
 - **Ping.pub Explorer:** [explorer.luxaecosystem.xyz/luxa](https://explorer.luxaecosystem.xyz/luxa)
+- **Community Explorers:**
+  - OneNov Explorer: [explorer.onenov.xyz/luxa](https://explorer.onenov.xyz/luxa)
+  - UTSA Explorer: [explorer.utsa.tech/networks/luxa-mainnet](https://explorer.utsa.tech/networks/luxa-mainnet)
+  - ANODE.TEAM Explorer: [explorer.anode.team/main/luxa](https://explorer.anode.team/main/luxa)
 - **LUXA Native Explorer:** [luxaecosystem.xyz/explorer.html](https://luxaecosystem.xyz/explorer.html)
+- **CometBFT RPC:** `https://rpc.luxaecosystem.xyz` (Mirrors: `https://luxa-rpc.validatorsg.com`, `https://luxa-rpc.onenov.xyz`, `https://rpc.nodesafe-app.xyz/luxa`, `https://luxa.rpc.m.anode.team`, `https://luxa-rpc.vickypulsican.com`)
+- **Cosmos REST API (LCD):** `https://api.luxaecosystem.xyz` (Mirrors: `https://luxa-api.validatorsg.com`, `https://luxa-api.onenov.xyz`, `https://api.nodesafe-app.xyz/luxa`, `https://luxa.api.m.anode.team`, `https://luxa-api.vickypulsican.com`)
+- **gRPC Endpoints:** `grpc-luxa.nodesafe-app.xyz:443`, `luxa.grpc.m.anode.team:443`
+- **Genesis File:** [luxaecosystem.xyz/genesis.json](https://luxaecosystem.xyz/genesis.json)
 
 ---
 
-### Official Telegram Ecosystem
+### Fast Node Sync (State Sync)
 
-- **Global Mini App & Wallet Gateway:** [@LuxaEcosystemBot](https://t.me/LuxaEcosystemBot)
-- **Arabic Mini App (`بوت لوكسا العربي`):** [@LuxaArabic_bot](https://t.me/LuxaArabic_bot)
-- **LUXA Galaxy Quest Hub:** [@Luxa_Galaxy_bot](https://t.me/Luxa_Galaxy_bot)
-- **Official Announcement Channel:** [t.me/LuxaToken_Official](https://t.me/LuxaToken_Official)
-- **Global Community Group:** [t.me/LuxaCommunity](https://t.me/LuxaCommunity)
+Configure `[statesync]` in `$HOME/.luxa/config/config.toml` to bootstrap a new `luxad` (`v1.0.0`) node in minutes:
 
----
-
-### Featured Repositories
-
-- [`luxaecosystem/luxa-chain`](https://github.com/luxaecosystem/luxa-chain): Core Cosmos SDK Layer-1 blockchain node (`luxad`), mainnet parameters, validator reference, and IBC channel registry.
-- [`luxaecosystem/luxa-explorer`](https://github.com/luxaecosystem/luxa-explorer) / [`luxa-network/Scan-Explorer`](https://github.com/luxa-network/Scan-Explorer): Open-source zero-backend block explorer & DeFi Hub for `luxa-1` and Cosmos chains, built with React and Vite.
-- [`luxaecosystem/luxa-lang`](https://github.com/luxaecosystem/luxa-lang): LX smart contract language, compiler and VS Code extension.
-- [`luxaecosystem/luxa-token-registry`](https://github.com/luxaecosystem/luxa-token-registry): Official token registry for LUXA assets.
-- [`luxaecosystem/.github`](https://github.com/luxaecosystem/.github): Organization-wide community health files and sponsorship configuration.
-
----
-
-### Support & Security
-
-- **Support Open Infrastructure:** Contribute via [luxaecosystem.xyz/donate.html](https://luxaecosystem.xyz/donate.html) (`LUXA`, `Noble USDC`, `ATOM`, `USDT`, `SOL`) or via the **Sponsor** button on our repositories.
-- **General & Partnership Inquiries:** [info@luxaecosystem.xyz](mailto:info@luxaecosystem.xyz)
-- **Security & Vulnerability Disclosures:** Please report security issues privately to [info@luxaecosystem.xyz](mailto:info@luxaecosystem.xyz) rather than opening public GitHub issues.
+```toml
+[statesync]
+enable = true
+rpc_servers = "[https://rpc.nodesafe-app.xyz/luxa,https://rpc.luxaecosystem.xyz,https://luxa-rpc.onenov.xyz](https://rpc.nodesafe-app.xyz/luxa,https://rpc.luxaecosystem.xyz,https://luxa-rpc.onenov.xyz)"
+trust_height = 658000
+trust_hash = "791B10DBFAC5DCDCC310F171BC7F4491BDEDD0B608D022E29BF8A17129A685C2"
+# 2/3 of 21-day unbonding time
+trust_period = "168h"
