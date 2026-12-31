@@ -9,6 +9,7 @@
 [![Website](https://img.shields.io/badge/Website-luxaecosystem.xyz-00FFCC?style=flat-square&logo=googlechrome&logoColor=black)](https://luxaecosystem.xyz)
 [![Spider Vault](https://img.shields.io/badge/Spider_Vault-spidervault.app-2ea8e6?style=flat-square)](https://spidervault.app)
 [![Spider Hub](https://img.shields.io/badge/Spider_Hub-hub.spidervault.app-0ea5e9?style=flat-square)](https://hub.spidervault.app)
+[![Spider Perps](https://img.shields.io/badge/Spider_Perps-perps.spidervault.app-0284c7?style=flat-square)](https://perps.spidervault.app)
 [![Spider Scan](https://img.shields.io/badge/Spider_Scan-scan.spidervault.app-38bdf8?style=flat-square)](https://scan.spidervault.app)
 [![Spider API](https://img.shields.io/badge/Spider_API-Scalar_Docs-6366f1?style=flat-square)](https://api.spidervault.app)
 [![Security](https://img.shields.io/badge/Security-Disclosure_Policy-22c55e?style=flat-square)](https://spidervault.app/security)
@@ -47,11 +48,11 @@ Every service listed below is live in production and verified active:
 | **LUXA Ecosystem** | [luxaecosystem.xyz](https://luxaecosystem.xyz) | Official Layer-1 portal, genesis, verification & community hub |
 | **Spider Vault** | [spidervault.app](https://spidervault.app) | Non-custodial multichain wallet portal ([Download](https://spidervault.app/get) · [Privacy](https://spidervault.app/privacy) · [Support](https://spidervault.app/support)) |
 | **Spider Hub** | [hub.spidervault.app](https://hub.spidervault.app) | Unified multichain trading terminal: live charts, cross-chain swaps (Cosmos IBC, Circle CCTP, EVM) & Arbitrum markets (`ARB/USDC`, `ARB/ETH`) |
-| **Spider Perps** | [hub.spidervault.app/perps](https://hub.spidervault.app/perps) | On-chain perpetuals trading interface with live order books & funding rates |
+| **Spider Perps** | [perps.spidervault.app](https://perps.spidervault.app) | On-chain perpetuals trading interface with live order books & funding rates |
 | **Spider Portfolio** | [hub.spidervault.app/portfolio](https://hub.spidervault.app/portfolio) | Multichain portfolio & staking dashboard with **IBC v10** denom resolution & **Arbitrum Multicall3** ERC-20 balance scanning |
 | **Spider Status** | [hub.spidervault.app/status](https://hub.spidervault.app/status) | Live network & ecosystem service status page |
-| **Spider Scan** | [scan.spidervault.app](https://scan.spidervault.app) | 40+ mainnet multichain explorer (Blocks, TXs, IBC Relayers, Staking, Governance & [Spider Hub Showcase](https://scan.spidervault.app/luxa/defi)) |
-| **Spider API** | [api.spidervault.app](https://api.spidervault.app) | Interactive **Scalar API Reference (OpenAPI 3.1.0)** — [openapi.json](https://api.spidervault.app/openapi.json) |
+| **Spider Scan** | [scan.spidervault.app](https://scan.spidervault.app) | 41 mainnet multichain explorer (40 Cosmos IBC + [Pi Network](https://scan.spidervault.app/pi), Token Market Card, real Perps OI & [Spider Hub Showcase](https://scan.spidervault.app/luxa/defi)) |
+| **Spider API** | [api.spidervault.app](https://api.spidervault.app) | Interactive **Scalar API Reference (OpenAPI 3.1.0 `v1.2.0`)** — [openapi.json](https://api.spidervault.app/openapi.json) |
 | **Security & Disclosure** | [spidervault.app/security](https://spidervault.app/security) | Security architecture, honest audit status, and RFC 9116 [security.txt](https://spidervault.app/.well-known/security.txt) |
 | **LDEX** | [ldex.luxaecosystem.xyz](https://ldex.luxaecosystem.xyz) | CosmWasm hybrid AMM & order-book interface on `luxa-1` |
 | **LUXA Scan / Ping.pub** | [scan.luxaecosystem.xyz](https://scan.luxaecosystem.xyz) | Legacy LUXA explorer · [explorer.luxaecosystem.xyz/luxa](https://explorer.luxaecosystem.xyz/luxa) |
@@ -61,8 +62,8 @@ Every service listed below is live in production and verified active:
 ### Core Architecture & Recent Upgrades
 
 - **LUXA Layer-1 (`luxa-1`):** Sovereign Cosmos SDK mainnet (`luxa` Bech32 prefix, SLIP-0044 coin type `118`) featuring a fixed maximum supply of **1,002,500,000 LUXA** (`uluxa`) with **0% inflation**, deterministic mathematical halving, 21-day unbonding, and CosmWasm smart contracts (`v0.50.0`).
-- **Spider Vault (Chrome, Edge, Firefox & Android):**
-  - **Multi-chain self-custody:** **Cosmos IBC** (built-in core chains + 200+ Cosmos Directory chains + pinned `LUXA L1` + `All Chains (incl. Unlisted)` toggle), **EVM** (Ethereum, Arbitrum One, Optimism, Base, Polygon, BNB Chain, Avalanche), and **Bitcoin Native SegWit (`bc1q...`)**.
+- **Spider Vault (`v2.0.9` — Chrome, Edge, Firefox & Android `v2.0.6`):**
+  - **Multi-chain self-custody:** **Cosmos IBC** (built-in core chains + 200+ Cosmos Directory chains + pinned `LUXA L1` + `All Chains (incl. Unlisted)` toggle), **EVM** (Ethereum, Arbitrum One, Optimism, Base, Polygon, BNB Chain, Avalanche), **Bitcoin Native SegWit (`bc1q...`)**, and **Pi Network (`G...`, pure-JS RFC 8032 Ed25519 + SLIP-0010 `m/44'/314159'/0'`)**.
   - **Client-side encryption:** **AES-256-GCM** & **PBKDF2 (210,000 iterations)** — keys remain strictly on the user's device with zero tracking.
   - **Global Gas & Fees engine:** on-chain gas simulation (`Auto · 1.45×` default), automatic retry on `out of gas` / `insufficient fee`, and user-editable **`Settings → Advanced → Gas & Fees`** (`Low / Average / High` + `Custom Limit`) across Cosmos, IBC, LUXA, Swap, and EVM.
   - **Native cross-chain swaps:** accurate provider detection (**Circle CCTP v2**, **Circle CCTP**, **IBC**, **Axelar**, **Hyperlane**, **Stargate**, **LayerZero**) plus zero-gas EVM warnings.
